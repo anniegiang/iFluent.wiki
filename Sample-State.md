@@ -20,7 +20,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    booking: ["Booking is no longer available"],
   },
   session: { currentUserId: 25 }
 }
