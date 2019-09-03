@@ -24,13 +24,4 @@
   },
   session: { currentUserId: 25 }
 }
- 
- 
-
-
-             
-
-
-
-}
 ```
