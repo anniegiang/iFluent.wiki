@@ -1,4 +1,4 @@
-iFluent is a [iTalki](https://www.italki.com/) clone, a platform for language learning enthusiasts. iTalki connects students and teachers all over the world through its simple and convenient platform. Teachers can showcase their services and students can book lessons from a variety of teachers.  
+iFluent is a [iTalki](https://www.italki.com/) clone, a platform for language learning enthusiasts. iTalki connects students and teachers all over the world through its simple and convenient platform. Teachers offer a wide range of lessons and students can book lessons across a variety of professional teachers.  
 ### 1. Hosting on Heroku (09/09/2019)
 
 ### 2. New account creation, login, and guest/demo login (09/09/2018, 2 days)
