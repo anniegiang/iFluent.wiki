@@ -14,8 +14,10 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * SessionForm
 * `#/signup`
   * SessionForm
-* `#/dashboard
+* `#/dashboard`
+* `#/user/:userId`
+  * UserShow
 * `#/teachers/:language`
   * TeachersIndex
 * `/:teacherId/:language`
-  *`TeacherShow`
+  * TeacherShow
