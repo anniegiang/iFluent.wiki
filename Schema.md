@@ -103,10 +103,7 @@
 | ------------------|:-------------:| -------------------------:| 
 | `language`        | string        | not null                  |
 
-
-* `teacher_id` references users
-
-## `teacher_teaches`
+## `teacher teaches`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
@@ -117,7 +114,7 @@
 * `teacher_id` references users
 * `language_id` references languages
 
-## `teacher_speaks`
+## `teacher speaks`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
