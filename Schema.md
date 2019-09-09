@@ -44,7 +44,7 @@
 | `id`              | integer       | not null, primary key     |
 | `student_id`      | integer       | not null, indexed         |
 | `lesson_id`       | integer       | not null, indexed         |
-| `body`            | string        | not null                  |
+| `body`            | text          | not null                  |
 
 * `student_id` references users
 * `lesson_id` references lessons
