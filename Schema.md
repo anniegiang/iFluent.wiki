@@ -70,7 +70,7 @@
 | `teacher_id`      | integer       | not null, indexed         |
 | `about_me`        | text          | not null                  |
 | `title`           | string        | not null                  |
-| `availability`    | date          | not null                  |
+| `availability`    | datetime      | not null                  |
 | `video_intro`     | string        | not null                  |
 | `hourly_rate`     | integer       |                           |
 | `trial_rate`      | integer       |                           |
