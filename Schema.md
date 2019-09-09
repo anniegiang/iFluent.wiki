@@ -57,7 +57,7 @@
 | ------------------|:-------------:| -------------------------:| 
 | `id`              | integer       | not null, primary key     |
 | `teacher_id`      | integer       | not null, indexed         |
-| `availability`    | date          | not null                  |
+| `availability`    | datetime      | not null                  |
 
 * `teacher_id` references users
 * index on `teacher_id`
@@ -68,6 +68,7 @@
 | ------------------|:-------------:| -------------------------:| 
 | `id`              | integer       | not null, primary key     |
 | `teacher_id`      | integer       | not null, indexed         |
+| `country`         | string        | not null                  |
 | `about_me`        | text          | not null                  |
 | `title`           | string        | not null                  |
 | `availability`    | datetime      | not null                  |
@@ -96,6 +97,36 @@
 
 * `lesson_id` references lessons
 * index on `lesson_id`
+
+## `languages`
+| **column name**   | **data type** | **details**               |
+| ------------------|:-------------:| -------------------------:| 
+| `language`        | string        | not null                  |
+
+
+* `teacher_id` references users
+
+## `teacher_teaches`
+
+| **column name**   | **data type** | **details**               |
+| ------------------|:-------------:| -------------------------:| 
+| `teacher_id`      | integer       | not null                  |
+| `language_id`     | integer       | not null                  |
+| `fluency`         | integer       | not null                  |
+
+* `teacher_id` references users
+* `language_id` references languages
+
+## `teacher_speaks`
+
+| **column name**   | **data type** | **details**               |
+| ------------------|:-------------:| -------------------------:| 
+| `teacher_id`      | integer       | not null                  |
+| `language_id`     | integer       | not null                  |
+| `fluency`         | integer       | not null                  |
+
+* `teacher_id` references users
+* `language_id` references languages
 
 
 
