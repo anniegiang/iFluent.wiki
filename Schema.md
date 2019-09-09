@@ -74,7 +74,8 @@
 | `about_me`        | text          | not null                  |
 | `title`           | string        | not null                  |
 | `availability`    | datetime      | not null                  |
-| `video_url`       | string        | not null                  |
+| `video_url`       | string        |                           |
+| `picture_url`     | string        |                           |
 | `hourly_rate`     | integer       |                           |
 | `trial_rate`      | integer       |                           |
 | `work_experience` | string        |                           |
