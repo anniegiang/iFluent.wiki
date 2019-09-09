@@ -5,6 +5,8 @@
 | `id`              | integer       | not null, primary key     |
 | `username`        | string        | not null, indexed, unique |
 | `email`           | string        | not null, indexed, unique |
+| `first_name`      | string        | not null                  |
+| `last_name`       | string        | not null                  |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |     
 | `created_at`      | datetime      | not null                  |
@@ -72,7 +74,7 @@
 | `about_me`        | text          | not null                  |
 | `title`           | string        | not null                  |
 | `availability`    | datetime      | not null                  |
-| `video_intro`     | string        | not null                  |
+| `video_url`       | string        | not null                  |
 | `hourly_rate`     | integer       |                           |
 | `trial_rate`      | integer       |                           |
 | `work_experience` | string        |                           |
