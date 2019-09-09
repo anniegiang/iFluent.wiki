@@ -89,6 +89,7 @@
 | `lesson_id`       | integer       | not null, indexed         |
 | `title`           | string        | not null                  |
 | `description`     | text          | not null                  |
+| `category`        | text          | not null                  |
 | `language`        | string        | not null                  |
 | `price`           | integer       | not null                  |
 | `duration`        | integer       | not null                  |
