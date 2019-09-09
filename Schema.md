@@ -93,17 +93,21 @@
 | `title`           | string        | not null                  |
 | `description`     | text          | not null                  |
 | `category`        | text          | not null                  |
-| `language`        | string        | not null                  |
+| `language_id`     | integer       | not null                  |
 | `price`           | integer       | not null                  |
 | `duration`        | integer       | not null                  |
 
 * `lesson_id` references lessons
+* `language_id` references languages
 * index on `lesson_id`
 
 ## `languages`
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
 | `language`        | string        | not null                  |
+| `lesson_id`       | integer       | not null                  |
+
+* `lesson_id` references lessons
 
 ## `teacher teaches`
 
