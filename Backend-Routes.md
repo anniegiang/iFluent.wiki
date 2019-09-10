@@ -6,8 +6,8 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/dashboard` - returns user information 
-* `GET /api/user/userId` - returns user information 
+* `GET /api/users` - returns user information 
+* `GET /api/users/:id` - returns user information 
 * `POST /api/users` - sign up
 
 ### `session`
@@ -15,8 +15,8 @@
 * `DELETE /api/session` - log out
 
 ### `teachers`
-* `GET /api/teachers/:language` - returns a list of teachers given a language
-* `GET /api/teacher/:teacherId/:language` - returns teacher's information
+* `GET /api/teachers` - returns a list of teachers given a language
+* `GET /api/teachers/:id` - returns teacher's information
 
 
 
