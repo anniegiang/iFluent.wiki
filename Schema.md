@@ -103,6 +103,7 @@
 ## `languages`
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
+| `id`              | integer       | not null, primary key     |
 | `language`        | string        | not null                  |
 | `lesson_id`       | integer       | not null                  |
 
