@@ -104,9 +104,6 @@
 | ------------------|:-------------:| -------------------------:| 
 | `id`              | integer       | not null, primary key     |
 | `language`        | string        | not null                  |
-| `lesson_id`       | integer       | not null                  |
-
-* `lesson_id` references `lessons`
 
 ## `teacher_teaches`
 
