@@ -56,10 +56,18 @@
 | ------------------|:-------------:| -------------------------:| 
 | `id`              | integer       | not null, primary key     |
 | `teacher_id`      | integer       | not null, indexed         |
-| `availability`    | datetime      | not null                  |
+| `timeslot_id`     | integer       | not null, indexed         |
 
+* `timeslot_id` references `availabilities`
 * `teacher_id` references `users`
-* index on `teacher_id`
+* index on `timeslot_id`
+
+## `availabilities`
+
+| **column name**   | **data type** | **details**               |
+| ------------------|:-------------:| -------------------------:| 
+| `id`              | integer       | not null, primary key     |
+| `timeslot`        | time          |                           |
 
 ## `teacher_details`
 
