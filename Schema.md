@@ -20,7 +20,7 @@
 | `id`              | integer       | not null, primary key     |
 | `teacher_id`      | integer       | not null, indexed         |
 
-* `teacher_id` references users
+* `teacher_id` references `users`
 * index on `teacher_id`
 
 ## `lesson enrollments`
@@ -31,8 +31,8 @@
 | `student_id`      | integer       | not null, indexed         |
 | `lesson_id`       | integer       | not null, indexed         |
 
-* `student_id` references users
-* `lesson_id` references lessons
+* `student_id` references `users`
+* `lesson_id` references `lessons`
 * index on `student_id`
 * index on `lesson_id`
 
@@ -45,8 +45,8 @@
 | `lesson_id`       | integer       | not null, indexed         |
 | `body`            | text          | not null                  |
 
-* `student_id` references users
-* `lesson_id` references lessons
+* `student_id` references `users`
+* `lesson_id` references `lessons`
 * index on `student_id`
 * index on `lesson_id`
 
@@ -58,7 +58,7 @@
 | `teacher_id`      | integer       | not null, indexed         |
 | `availability`    | datetime      | not null                  |
 
-* `teacher_id` references users
+* `teacher_id` references `users`
 * index on `teacher_id`
 
 ## `teacher details`
@@ -79,7 +79,7 @@
 | `education`       | string        |                           |
 | `certificates`    | string        |                           |
 
-* `teacher_id` references users
+* `teacher_id` references `users`
 * index on `teacher_id`
 
 ## `lesson details`
@@ -95,8 +95,8 @@
 | `price`           | integer       | not null                  |
 | `duration`        | integer       | not null                  |
 
-* `lesson_id` references lessons
-* `language_id` references languages
+* `lesson_id` references `lessons`
+* `language_id` references `languages`
 * index on `lesson_id`
 
 ## `languages`
@@ -106,7 +106,7 @@
 | `language`        | string        | not null                  |
 | `lesson_id`       | integer       | not null                  |
 
-* `lesson_id` references lessons
+* `lesson_id` references `lessons`
 
 ## `teacher teaches`
 
@@ -116,8 +116,8 @@
 | `language_id`     | integer       | not null                  |
 | `fluency`         | integer       | not null                  |
 
-* `teacher_id` references users
-* `language_id` references languages
+* `teacher_id` references `users`
+* `language_id` references `languages`
 
 ## `teacher speaks`
 
@@ -127,8 +127,8 @@
 | `language_id`     | integer       | not null                  |
 | `fluency`         | integer       | not null                  |
 
-* `teacher_id` references users
-* `language_id` references languages
+* `teacher_id` references `users`
+* `language_id` references `languages`
 
 
 
