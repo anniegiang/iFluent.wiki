@@ -1,4 +1,5 @@
-Welcome to the iFluent wiki! (https://www.italki.com/)
+Welcome to the [iFluent](https://ifluent.herokuapp.com/#/) wiki! 
+
 
 * [MVP list](https://github.com/anniegiang/iFluent/wiki/MVP-list)
 
