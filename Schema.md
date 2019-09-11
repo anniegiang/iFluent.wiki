@@ -16,12 +16,21 @@
 ## `lessons`
 
 | **column name**   | **data type** | **details**               |
-| ------------------|:-------------:| -------------------------:|  
+| ------------------|:-------------:| -------------------------:| 
 | `id`              | integer       | not null, primary key     |
 | `teacher_id`      | integer       | not null, indexed         |
+| `lesson_id`       | integer       | not null, indexed         |
+| `title`           | string        | not null                  |
+| `description`     | text          | not null                  |
+| `category`        | text          | not null                  |
+| `language_id`     | integer       | not null                  |
+| `price`           | integer       | not null                  |
+| `duration`        | integer       | not null                  |
 
 * `teacher_id` references `users`
-* index on `teacher_id`
+* `lesson_id` references `lessons`
+* `language_id` references `languages`
+* index on `lesson_id`
 
 ## `lesson_enrollments`
 
@@ -50,6 +59,13 @@
 * index on `student_id`
 * index on `lesson_id`
 
+## `availabilities`
+
+| **column name**   | **data type** | **details**               |
+| ------------------|:-------------:| -------------------------:| 
+| `id`              | integer       | not null, primary key     |
+| `timeslot`        | time          |                           |
+
 ## `teacher_availabilities`
 
 | **column name**   | **data type** | **details**               |
@@ -61,13 +77,6 @@
 * `teacher_id` references `users`
 * `timeslot_id` references `availabilities`
 * index on `timeslot_id`
-
-## `availabilities`
-
-| **column name**   | **data type** | **details**               |
-| ------------------|:-------------:| -------------------------:| 
-| `id`              | integer       | not null, primary key     |
-| `timeslot`        | time          |                           |
 
 ## `teacher_details`
 
@@ -89,23 +98,6 @@
 
 * `teacher_id` references `users`
 * index on `teacher_id`
-
-## `lesson_details`
-
-| **column name**   | **data type** | **details**               |
-| ------------------|:-------------:| -------------------------:| 
-| `id`              | integer       | not null, primary key     |
-| `lesson_id`       | integer       | not null, indexed         |
-| `title`           | string        | not null                  |
-| `description`     | text          | not null                  |
-| `category`        | text          | not null                  |
-| `language_id`     | integer       | not null                  |
-| `price`           | integer       | not null                  |
-| `duration`        | integer       | not null                  |
-
-* `lesson_id` references `lessons`
-* `language_id` references `languages`
-* index on `lesson_id`
 
 ## `languages`
 | **column name**   | **data type** | **details**               |
