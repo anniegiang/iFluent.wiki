@@ -23,7 +23,7 @@
 * `teacher_id` references `users`
 * index on `teacher_id`
 
-## `lesson enrollments`
+## `lesson_enrollments`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
@@ -50,7 +50,7 @@
 * index on `student_id`
 * index on `lesson_id`
 
-## `teacher availability`
+## `teacher_availabilities`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
@@ -61,7 +61,7 @@
 * `teacher_id` references `users`
 * index on `teacher_id`
 
-## `teacher details`
+## `teacher_details`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
@@ -82,7 +82,7 @@
 * `teacher_id` references `users`
 * index on `teacher_id`
 
-## `lesson details`
+## `lesson_details`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
@@ -108,7 +108,7 @@
 
 * `lesson_id` references `lessons`
 
-## `teacher teaches`
+## `teacher_teaches`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
@@ -119,7 +119,7 @@
 * `teacher_id` references `users`
 * `language_id` references `languages`
 
-## `teacher speaks`
+## `teacher_speaks`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
