@@ -58,8 +58,8 @@
 | `teacher_id`      | integer       | not null, indexed         |
 | `timeslot_id`     | integer       | not null, indexed         |
 
-* `timeslot_id` references `availabilities`
 * `teacher_id` references `users`
+* `timeslot_id` references `availabilities`
 * index on `timeslot_id`
 
 ## `availabilities`
