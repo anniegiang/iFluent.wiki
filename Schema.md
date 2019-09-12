@@ -87,11 +87,10 @@
 | `country`         | string        | not null                  |
 | `about_me`        | text          | not null                  |
 | `title`           | string        | not null                  |
-| `availability`    | datetime      | not null                  |
 | `video_url`       | string        |                           |
 | `picture_url`     | string        |                           |
-| `hourly_rate`     | integer       |                           |
-| `trial_rate`      | integer       |                           |
+| `hourly_rate`     | float         |                           |
+| `trial_rate`      | float         |                           |
 | `work_experience` | string        |                           |
 | `education`       | string        |                           |
 | `certificates`    | string        |                           |
