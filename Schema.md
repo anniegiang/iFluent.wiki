@@ -5,6 +5,7 @@
 | `id`              | integer       | not null, primary key     |
 | `email`           | string        | not null, indexed, unique |
 | `name`            | string        | not null                  |
+| `picture_url`     | string        |                           |
 | `password_digest` | string        | not null                  |
 | `session_token`   | string        | not null, indexed, unique |     
 | `created_at`      | datetime      | not null                  |
@@ -88,7 +89,6 @@
 | `about_me`        | text          | not null                  |
 | `title`           | string        | not null                  |
 | `video_url`       | string        |                           |
-| `picture_url`     | string        |                           |
 | `hourly_rate`     | float         |                           |
 | `trial_rate`      | float         |                           |
 | `work_experience` | string        |                           |
