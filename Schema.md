@@ -79,7 +79,7 @@
 * `timeslot_id` references `availabilities`
 * index on `timeslot_id`
 
-## `teacher_info`
+## `teachers`
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
