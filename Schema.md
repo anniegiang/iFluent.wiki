@@ -108,8 +108,8 @@
 
 | **column name**   | **data type** | **details**               |
 | ------------------|:-------------:| -------------------------:| 
-| `teacher_id`      | integer       | not null                  |
-| `language_id`     | integer       | not null                  |
+| `teacher_id`      | integer       | not null, indexed         |
+| `language_id`     | integer       | not null, indexed         |
 | `fluency`         | integer       | not null                  |
 
 * `teacher_id` references `users`
