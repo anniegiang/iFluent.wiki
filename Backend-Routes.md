@@ -15,7 +15,7 @@
 * `DELETE /api/session` - log out
 
 ### `teachers`
-* `GET /api/teachers` - returns a list of teachers given a language
+* `GET /api/teachers/:languageId` - returns a list of teachers given a language
 * `GET /api/teachers/:id` - returns teacher's information
 
 
