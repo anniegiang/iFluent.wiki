@@ -9,10 +9,9 @@ iFluent is a [iTalki](https://www.italki.com/) clone, a platform for language le
 ### 3. User Profiles (09/11/2019, 2 days)
 * Logged in users can view their profile on their dashboard
 * Users can view teacher profiles
-* Users can view calendar of teacher availability
-* Users can view reviews
 
 ### 4. Booking Lessons (09/13/2019, 2 days)
+* Users can view calendar of teacher availability
 * Logged in users can book lessons
 * Logged in users cancel lessons
 * Logged in users can update lessons
@@ -22,6 +21,7 @@ iFluent is a [iTalki](https://www.italki.com/) clone, a platform for language le
 * Users can search for teachers by teacher name
 
 ### 6. Student reviews (09/16/2019, 1 day)
+* Users can view reviews
 * Enrolled students can leave a review
 * Enrolled students can update a review
 * Enrolled students can delete a review
